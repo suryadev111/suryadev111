@@ -95,7 +95,7 @@
           font-family="Arial,sans-serif"
           font-size="23"
           font-weight="bold">
-      0s
+      1h 53m 11s
     </text>
     
 
@@ -117,7 +117,7 @@
           font-family="Arial,sans-serif"
           font-size="23"
           font-weight="bold">
-      0s
+      16m 10s
     </text>
     
 
@@ -139,7 +139,7 @@
           font-family="Arial,sans-serif"
           font-size="23"
           font-weight="bold">
-      Sun, 29 Nov
+      Sat, 05 Dec
     </text>
     
 
@@ -161,7 +161,7 @@
           font-family="Arial,sans-serif"
           font-size="23"
           font-weight="bold">
-      0 days
+      1 days
     </text>
     
 
@@ -367,9 +367,9 @@
           rx="8"
           fill="#20243A"/>
 
-    <rect x="523" y="497.0"
+    <rect x="523" y="310.0"
           width="42"
-          height="3.0"
+          height="190.0"
           rx="8"
           fill="url(#cyan)"/>
 
@@ -382,12 +382,12 @@
     </text>
 
     <text x="544"
-          y="487.0"
+          y="300.0"
           fill="#FFFFFF"
           text-anchor="middle"
           font-family="Arial,sans-serif"
           font-size="9">
-      0m
+      113m
     </text>
     
 
@@ -400,18 +400,219 @@
 </text>
 
 
-    <circle cx="790" cy="385"
-            r="75"
-            fill="none"
-            stroke="#343A52"
-            stroke-width="20"/>
+        <circle cx="790" cy="385"
+                r="75"
+                fill="none"
+                stroke="#00E5FF"
+                stroke-width="20"
+                stroke-dasharray="152.72 318.52"
+                stroke-dashoffset="0.00"
+                transform="rotate(-90 790 385)"/>
+        
 
-    <text x="790" y="390"
+        <circle cx="900"
+                cy="316"
+                r="5"
+                fill="#00E5FF"/>
+
+        <text x="913"
+              y="320"
+              fill="#DCE3F5"
+              font-family="Arial,sans-serif"
+              font-size="12">
+          Java Properties
+        </text>
+
+        <text x="970"
+              y="320"
+              fill="#8F9AB5"
+              text-anchor="end"
+              font-family="Arial,sans-serif"
+              font-size="11">
+          32.4%
+        </text>
+        
+
+        <circle cx="790" cy="385"
+                r="75"
+                fill="none"
+                stroke="#A78BFA"
+                stroke-width="20"
+                stroke-dasharray="147.87 323.37"
+                stroke-dashoffset="-152.72"
+                transform="rotate(-90 790 385)"/>
+        
+
+        <circle cx="900"
+                cy="353"
+                r="5"
+                fill="#A78BFA"/>
+
+        <text x="913"
+              y="357"
+              fill="#DCE3F5"
+              font-family="Arial,sans-serif"
+              font-size="12">
+          Java
+        </text>
+
+        <text x="970"
+              y="357"
+              fill="#8F9AB5"
+              text-anchor="end"
+              font-family="Arial,sans-serif"
+              font-size="11">
+          31.4%
+        </text>
+        
+
+        <circle cx="790" cy="385"
+                r="75"
+                fill="none"
+                stroke="#F472B6"
+                stroke-width="20"
+                stroke-dasharray="100.69 370.55"
+                stroke-dashoffset="-300.59"
+                transform="rotate(-90 790 385)"/>
+        
+
+        <circle cx="900"
+                cy="390"
+                r="5"
+                fill="#F472B6"/>
+
+        <text x="913"
+              y="394"
+              fill="#DCE3F5"
+              font-family="Arial,sans-serif"
+              font-size="12">
+          SQL
+        </text>
+
+        <text x="970"
+              y="394"
+              fill="#8F9AB5"
+              text-anchor="end"
+              font-family="Arial,sans-serif"
+              font-size="11">
+          21.4%
+        </text>
+        
+
+        <circle cx="790" cy="385"
+                r="75"
+                fill="none"
+                stroke="#34D399"
+                stroke-width="20"
+                stroke-dasharray="68.22 403.02"
+                stroke-dashoffset="-401.29"
+                transform="rotate(-90 790 385)"/>
+        
+
+        <circle cx="900"
+                cy="427"
+                r="5"
+                fill="#34D399"/>
+
+        <text x="913"
+              y="431"
+              fill="#DCE3F5"
+              font-family="Arial,sans-serif"
+              font-size="12">
+          XML
+        </text>
+
+        <text x="970"
+              y="431"
+              fill="#8F9AB5"
+              text-anchor="end"
+              font-family="Arial,sans-serif"
+              font-size="11">
+          14.5%
+        </text>
+        
+
+        <circle cx="790" cy="385"
+                r="75"
+                fill="none"
+                stroke="#FBBF24"
+                stroke-width="20"
+                stroke-dasharray="1.73 469.50"
+                stroke-dashoffset="-469.50"
+                transform="rotate(-90 790 385)"/>
+        
+
+        <circle cx="900"
+                cy="464"
+                r="5"
+                fill="#FBBF24"/>
+
+        <text x="913"
+              y="468"
+              fill="#DCE3F5"
+              font-family="Arial,sans-serif"
+              font-size="12">
+          Other
+        </text>
+
+        <text x="970"
+              y="468"
+              fill="#8F9AB5"
+              text-anchor="end"
+              font-family="Arial,sans-serif"
+              font-size="11">
+          0.4%
+        </text>
+        
+
+        <circle cx="790" cy="385"
+                r="75"
+                fill="none"
+                stroke="#60A5FA"
+                stroke-width="20"
+                stroke-dasharray="0.00 471.24"
+                stroke-dashoffset="-471.24"
+                transform="rotate(-90 790 385)"/>
+        
+
+        <circle cx="900"
+                cy="501"
+                r="5"
+                fill="#60A5FA"/>
+
+        <text x="913"
+              y="505"
+              fill="#DCE3F5"
+              font-family="Arial,sans-serif"
+              font-size="12">
+          Markdown
+        </text>
+
+        <text x="970"
+              y="505"
+              fill="#8F9AB5"
+              text-anchor="end"
+              font-family="Arial,sans-serif"
+              font-size="11">
+          0.0%
+        </text>
+        
+
+    <text x="790" y="383"
+          fill="#FFFFFF"
+          text-anchor="middle"
+          font-family="Arial,sans-serif"
+          font-size="19"
+          font-weight="bold">
+      6
+    </text>
+
+    <text x="790" y="402"
           fill="#8F9AB5"
           text-anchor="middle"
           font-family="Arial,sans-serif"
-          font-size="12">
-      NO DATA
+          font-size="10">
+      LANGUAGES
     </text>
     
 
@@ -424,7 +625,7 @@
       font-family="Arial,sans-serif"
       font-size="11">
   29 Nov 2026 — 05 Dec 2026 |
-  TOP LANGUAGE: No data
+  TOP LANGUAGE: Java Properties
 </text>
 
 <text x="960" y="590"
