@@ -95,7 +95,7 @@
           font-family="Arial,sans-serif"
           font-size="23"
           font-weight="bold">
-      1h 53m 11s
+      4h 58s
     </text>
     
 
@@ -117,7 +117,7 @@
           font-family="Arial,sans-serif"
           font-size="23"
           font-weight="bold">
-      16m 10s
+      34m 25s
     </text>
     
 
@@ -139,7 +139,7 @@
           font-family="Arial,sans-serif"
           font-size="23"
           font-weight="bold">
-      Sat, 05 Dec
+      Sun, 06 Dec
     </text>
     
 
@@ -161,7 +161,7 @@
           font-family="Arial,sans-serif"
           font-size="23"
           font-weight="bold">
-      1 days
+      2 days
     </text>
     
 
@@ -337,9 +337,9 @@
           rx="8"
           fill="#20243A"/>
 
-    <rect x="445" y="310.0"
+    <rect x="445" y="331.7"
           width="42"
-          height="190.0"
+          height="168.3"
           rx="8"
           fill="url(#cyan)"/>
 
@@ -352,7 +352,7 @@
     </text>
 
     <text x="466"
-          y="300.0"
+          y="321.7"
           fill="#FFFFFF"
           text-anchor="middle"
           font-family="Arial,sans-serif"
@@ -367,9 +367,9 @@
           rx="8"
           fill="#20243A"/>
 
-    <rect x="523" y="497.0"
+    <rect x="523" y="310.0"
           width="42"
-          height="3.0"
+          height="190.0"
           rx="8"
           fill="url(#cyan)"/>
 
@@ -382,12 +382,12 @@
     </text>
 
     <text x="544"
-          y="487.0"
+          y="300.0"
           fill="#FFFFFF"
           text-anchor="middle"
           font-family="Arial,sans-serif"
           font-size="9">
-      0m
+      128m
     </text>
     
 
@@ -405,7 +405,7 @@
                 fill="none"
                 stroke="#00E5FF"
                 stroke-width="20"
-                stroke-dasharray="152.72 318.52"
+                stroke-dasharray="226.89 244.35"
                 stroke-dashoffset="0.00"
                 transform="rotate(-90 790 385)"/>
         
@@ -420,7 +420,7 @@
               fill="#DCE3F5"
               font-family="Arial,sans-serif"
               font-size="12">
-          Java Properties
+          Java
         </text>
 
         <text x="970"
@@ -429,7 +429,7 @@
               text-anchor="end"
               font-family="Arial,sans-serif"
               font-size="11">
-          32.4%
+          48.1%
         </text>
         
 
@@ -438,8 +438,8 @@
                 fill="none"
                 stroke="#A78BFA"
                 stroke-width="20"
-                stroke-dasharray="147.87 323.37"
-                stroke-dashoffset="-152.72"
+                stroke-dasharray="72.55 398.69"
+                stroke-dashoffset="-226.89"
                 transform="rotate(-90 790 385)"/>
         
 
@@ -453,7 +453,7 @@
               fill="#DCE3F5"
               font-family="Arial,sans-serif"
               font-size="12">
-          Java
+          Java Properties
         </text>
 
         <text x="970"
@@ -462,7 +462,7 @@
               text-anchor="end"
               font-family="Arial,sans-serif"
               font-size="11">
-          31.4%
+          15.4%
         </text>
         
 
@@ -471,8 +471,8 @@
                 fill="none"
                 stroke="#F472B6"
                 stroke-width="20"
-                stroke-dasharray="100.69 370.55"
-                stroke-dashoffset="-300.59"
+                stroke-dasharray="60.30 410.94"
+                stroke-dashoffset="-299.44"
                 transform="rotate(-90 790 385)"/>
         
 
@@ -486,7 +486,7 @@
               fill="#DCE3F5"
               font-family="Arial,sans-serif"
               font-size="12">
-          SQL
+          Other
         </text>
 
         <text x="970"
@@ -495,7 +495,7 @@
               text-anchor="end"
               font-family="Arial,sans-serif"
               font-size="11">
-          21.4%
+          12.8%
         </text>
         
 
@@ -504,8 +504,8 @@
                 fill="none"
                 stroke="#34D399"
                 stroke-width="20"
-                stroke-dasharray="68.22 403.02"
-                stroke-dashoffset="-401.29"
+                stroke-dasharray="47.30 423.94"
+                stroke-dashoffset="-359.74"
                 transform="rotate(-90 790 385)"/>
         
 
@@ -519,7 +519,7 @@
               fill="#DCE3F5"
               font-family="Arial,sans-serif"
               font-size="12">
-          XML
+          SQL
         </text>
 
         <text x="970"
@@ -528,7 +528,7 @@
               text-anchor="end"
               font-family="Arial,sans-serif"
               font-size="11">
-          14.5%
+          10.0%
         </text>
         
 
@@ -537,8 +537,8 @@
                 fill="none"
                 stroke="#FBBF24"
                 stroke-width="20"
-                stroke-dasharray="1.73 469.50"
-                stroke-dashoffset="-469.50"
+                stroke-dasharray="32.04 439.20"
+                stroke-dashoffset="-407.04"
                 transform="rotate(-90 790 385)"/>
         
 
@@ -552,7 +552,7 @@
               fill="#DCE3F5"
               font-family="Arial,sans-serif"
               font-size="12">
-          Other
+          XML
         </text>
 
         <text x="970"
@@ -561,7 +561,7 @@
               text-anchor="end"
               font-family="Arial,sans-serif"
               font-size="11">
-          0.4%
+          6.8%
         </text>
         
 
@@ -570,8 +570,8 @@
                 fill="none"
                 stroke="#60A5FA"
                 stroke-width="20"
-                stroke-dasharray="0.00 471.24"
-                stroke-dashoffset="-471.24"
+                stroke-dasharray="30.14 441.09"
+                stroke-dashoffset="-439.08"
                 transform="rotate(-90 790 385)"/>
         
 
@@ -585,7 +585,7 @@
               fill="#DCE3F5"
               font-family="Arial,sans-serif"
               font-size="12">
-          Markdown
+          Text
         </text>
 
         <text x="970"
@@ -594,7 +594,7 @@
               text-anchor="end"
               font-family="Arial,sans-serif"
               font-size="11">
-          0.0%
+          6.4%
         </text>
         
 
@@ -604,7 +604,7 @@
           font-family="Arial,sans-serif"
           font-size="19"
           font-weight="bold">
-      6
+      9
     </text>
 
     <text x="790" y="402"
@@ -625,7 +625,7 @@
       font-family="Arial,sans-serif"
       font-size="11">
   30 Nov 2026 — 06 Dec 2026 |
-  TOP LANGUAGE: Java Properties
+  TOP LANGUAGE: Java
 </text>
 
 <text x="960" y="590"
