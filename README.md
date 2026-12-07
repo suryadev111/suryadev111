@@ -160,13 +160,14 @@ alt="Most Used Languages" />
  
 # ◈ 04 — ACHIEVEMENTS UNLOCKED
  
-<sub>GITHUB TROPHIES • MILESTONES • CONTRIBUTIONS</sub>
+<sub>PLAYER LEVEL • XP • SKILL TREE</sub>
  
 <br/><br/>
  
  
-<img src="https://github-profile-trophy.vercel.app/?username=suryadev111&theme=onedark&no-frame=true&no-bg=true&margin-w=15&margin-h=10&column=4&row=2"
-     alt="GitHub Profile Trophies" />
+<img src="./profile/player-card.svg"
+     width="100%"
+     alt="Player Card" />
  
  
 </div>
