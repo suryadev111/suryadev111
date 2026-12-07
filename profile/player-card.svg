@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="270" viewBox="0 0 800 270" role="img" aria-label="Player card for suryadev111: level 4, Apprentice Dev">
+<defs><linearGradient id="g1" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#ff2d78"/><stop offset="1" stop-color="#7df9ff"/></linearGradient></defs>
+<style>
+    .card { fill: #0d0d1a; stroke: #2a2a4a; stroke-width: 1.5; }
+    .name { fill: #ffffff; font: 800 30px 'Segoe UI', Arial, sans-serif; }
+    .rank { fill: #7df9ff; font: 700 14px 'Segoe UI', Arial, sans-serif; letter-spacing: 2px; }
+    .handle { fill: #8b8ba7; font: 600 13px 'Segoe UI', Arial, sans-serif; }
+    .lab { fill: #ff2d78; font: 700 11px 'Segoe UI', Arial, sans-serif; letter-spacing: 2px; }
+    .xp { fill: #ffffff; font: 600 12px 'Segoe UI', Arial, sans-serif; }
+    .lvl { fill: #ffffff; font: 800 16px 'Segoe UI', Arial, sans-serif; }
+    .chip { fill: #12122a; stroke: #2a2a4a; stroke-width: 1; }
+    .chipv { fill: #7df9ff; font: 800 18px 'Segoe UI', Arial, sans-serif; }
+    .chipl { fill: #ff2d78; font: 700 8.5px 'Segoe UI', Arial, sans-serif; letter-spacing: 1px; }
+    .leg { fill: #cfd3ff; font: 600 11px 'Segoe UI', Arial, sans-serif; }
+    .small { fill: #8b8ba7; font: 600 10px 'Segoe UI', Arial, sans-serif; letter-spacing: 1.5px; }
+    .initial { fill: #ff2d78; font: 800 44px 'Segoe UI', Arial, sans-serif; }
+    </style>
+<rect class="card" x="1" y="1" width="798" height="268" rx="14"/>
+<rect x="16" y="1" width="768" height="3" rx="1.5" fill="url(#g1)"/>
+<clipPath id="av"><circle cx="100" cy="100" r="50"/></clipPath><image href="data:image/jpeg;base64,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" x="50" y="50" width="100" height="100" clip-path="url(#av)" preserveAspectRatio="xMidYMid slice"/>
+<circle cx="100" cy="100" r="54" fill="none" stroke="url(#g1)" stroke-width="3"/>
+<rect x="58" y="166" width="84" height="28" rx="14" fill="#ff2d78"/>
+<text class="lvl" x="100" y="185" text-anchor="middle">LVL 4</text>
+<text class="small" x="100" y="226" text-anchor="middle">PLAYER ONE</text>
+<text class="small" x="100" y="242" text-anchor="middle">SINCE 2026</text>
+<text class="name" x="190" y="62">SURYA</text>
+<text class="rank" x="190" y="86">RANK: APPRENTICE DEV</text>
+<text class="handle" x="770" y="50" text-anchor="end">@suryadev111</text>
+<text class="lab" x="190" y="116">EXPERIENCE</text>
+<text class="xp" x="770" y="116" text-anchor="end">980 / 1,600 XP</text>
+<rect x="190" y="124" width="580" height="14" rx="7" fill="#1a1a33"/>
+<rect x="190" y="124" width="66.3" height="14" rx="7" fill="url(#g1)"/>
+<rect class="chip" x="190" y="150" width="108" height="46" rx="8"/><text class="chipv" x="244" y="173" text-anchor="middle">76</text><text class="chipl" x="244" y="187" text-anchor="middle">COMMITS</text>
+<rect class="chip" x="308" y="150" width="108" height="46" rx="8"/><text class="chipv" x="362" y="173" text-anchor="middle">0</text><text class="chipl" x="362" y="187" text-anchor="middle">PULL REQUESTS</text>
+<rect class="chip" x="426" y="150" width="108" height="46" rx="8"/><text class="chipv" x="480" y="173" text-anchor="middle">5</text><text class="chipl" x="480" y="187" text-anchor="middle">REPOSITORIES</text>
+<rect class="chip" x="544" y="150" width="108" height="46" rx="8"/><text class="chipv" x="598" y="173" text-anchor="middle">3</text><text class="chipl" x="598" y="187" text-anchor="middle">STARS</text>
+<rect class="chip" x="662" y="150" width="108" height="46" rx="8"/><text class="chipv" x="716" y="173" text-anchor="middle">1</text><text class="chipl" x="716" y="187" text-anchor="middle">FOLLOWERS</text>
+<text class="lab" x="190" y="216">SKILL TREE</text>
+<clipPath id="lb"><rect x="190" y="224" width="580" height="10" rx="5"/></clipPath>
+<g clip-path="url(#lb)"><rect x="190.0" y="224" width="580.0" height="10" fill="#e8963a"/></g>
+<circle cx="194" cy="252" r="4" fill="#e8963a"/><text class="leg" x="203" y="256">Java 100%</text>
+<text class="small" x="770" y="72" text-anchor="end">UPDATED 2026-12-07</text>
+</svg>
