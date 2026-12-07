@@ -63,6 +63,7 @@ Interests:
 - 🎮 Gamer when I'm not coding.
 
 </td>
+
 <td width="40%" align="center" valign="middle">
 
 <img src="https://skillicons.dev/icons?i=java,python,js,react,spring&perline=3&theme=dark" width="100%" />
@@ -100,6 +101,7 @@ Interests:
 <img src="https://skillicons.dev/icons?i=java,python,c,js&theme=dark" />
 
 </td>
+
 <td width="50%" align="center" valign="top">
 
 ### 🎨 Frontend Development
@@ -108,6 +110,7 @@ Interests:
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" align="center" valign="top">
 
@@ -116,6 +119,7 @@ Interests:
 <img src="https://skillicons.dev/icons?i=spring,nodejs,flask,django,mysql,mongodb,postgres&theme=dark" />
 
 </td>
+
 <td width="50%" align="center" valign="top">
 
 ### 🛠️ Tools & Platforms
@@ -136,18 +140,21 @@ Interests:
 
 <br/><br/>
 
-<img height="180"
-src="https://github-readme-stats-eight-theta.vercel.app/api?username=suryadev111&cache_seconds=21600&layout=compact&theme=radical&border_radius=12"
-alt="GitHub Statistics" />
+<img
+src="https://github-readme-stats.vercel.app/api?username=suryadev111&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&cache_seconds=21600"
+width="49%"
+alt="GitHub Statistics"
+/>
 
-<img height="180"
-src="https://streak-stats.demolab.com/?user=suryadev111&theme=radical&hide_border=true&timezone=Asia%2FKolkata"
-alt="GitHub Contribution Streak" />
+<img
+src="https://github-readme-streak-stats.herokuapp.com/?user=suryadev111&theme=radical&hide_border=true&date_format=M%20j%5B%2C%20Y%5D"
+width="49%"
+alt="GitHub Contribution Streak"
+/>
 
 </div>
 
 ---
-
 
 <div align="center">
 
@@ -157,16 +164,15 @@ alt="GitHub Contribution Streak" />
 
 <br/><br/>
 
-
-<img src="https://github-profile-trophy.vercel.app/?username=suryadev111&theme=radical&no-frame=true&no-bg=true&column=4"
-     width="100%"
-     alt="GitHub Profile Trophies" />
-
+<img
+src="https://github-profile-trophy.vercel.app/?username=suryadev111&theme=radical&no-frame=true&no-bg=true&column=4"
+width="100%"
+alt="GitHub Profile Trophies"
+/>
 
 </div>
 
 ---
-
 
 <div align="center">
 
@@ -176,9 +182,11 @@ alt="GitHub Contribution Streak" />
 
 <br/><br/>
 
-<img src="./activity-graph.svg"
-     width="100%"
-     alt="Contribution Activity Graph" />
+<img
+src="https://raw.githubusercontent.com/suryadev111/suryadev111/main/activity-graph.svg"
+width="100%"
+alt="Contribution Activity Graph"
+/>
 
 </div>
 
@@ -192,9 +200,11 @@ alt="GitHub Contribution Streak" />
 
 <br/><br/>
 
-<img src="https://ghchart.rshah.org/00E5FF/suryadev111"
-     width="100%"
-     alt="GitHub Contribution Calendar" />
+<img
+src="https://ghchart.rshah.org/00E5FF/suryadev111"
+width="100%"
+alt="GitHub Contribution Calendar"
+/>
 
 </div>
 
@@ -208,9 +218,11 @@ alt="GitHub Contribution Streak" />
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/suryadev111/suryadev111/output/github-contribution-grid-snake-dark.svg"
-     width="100%"
-     alt="Dark Contribution Snake Animation" />
+<img
+src="https://raw.githubusercontent.com/suryadev111/suryadev111/output/github-contribution-grid-snake-dark.svg"
+width="100%"
+alt="Dark Contribution Snake Animation"
+/>
 
 </div>
 
@@ -230,11 +242,11 @@ alt="GitHub Contribution Streak" />
 
 <!--START_SECTION:waka-->
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/suryadev111/suryadev111/main/assets/wakatime-dashboard.svg"
-       width="100%"
-       alt="WakaTime Coding Analytics Dashboard"/>
-</div>
+<img
+src="https://raw.githubusercontent.com/suryadev111/suryadev111/main/assets/wakatime-dashboard.svg"
+width="100%"
+alt="WakaTime Coding Analytics Dashboard"
+/>
 
 <!--END_SECTION:waka-->
 
@@ -256,6 +268,7 @@ alt="GitHub Contribution Streak" />
 
 <table>
 <tr>
+
 <td width="50%" align="center" valign="top">
 
 ### 🎮 Rock Paper Scissors
@@ -273,6 +286,7 @@ A fun game built with interactive gameplay.
 </a>
 
 </td>
+
 <td width="50%" align="center" valign="top">
 
 ### ❌ Tic Tac Toe
@@ -290,6 +304,7 @@ A simple and entertaining Tic Tac Toe project.
 </a>
 
 </td>
+
 </tr>
 </table>
 
@@ -313,7 +328,7 @@ A simple and entertaining Tic Tac Toe project.
 
 <br/><br/>
 
-<img src="./3d-city.gif" width="100%" alt="Animated 3D Neon City" />
+<img src="https://raw.githubusercontent.com/suryadev111/suryadev111/main/3d-city.gif" width="100%" alt="Animated 3D Neon City" />
 
 <br/>
 
