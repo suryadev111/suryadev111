@@ -101,7 +101,6 @@ Interests:
 <img src="https://skillicons.dev/icons?i=java,python,c,js&theme=dark" />
 
 </td>
-
 <td width="50%" align="center" valign="top">
 
 ### 🎨 Frontend Development
@@ -110,7 +109,6 @@ Interests:
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" align="center" valign="top">
 
@@ -119,7 +117,6 @@ Interests:
 <img src="https://skillicons.dev/icons?i=spring,nodejs,flask,django,mysql,mongodb,postgres&theme=dark" />
 
 </td>
-
 <td width="50%" align="center" valign="top">
 
 ### 🛠️ Tools & Platforms
@@ -140,17 +137,15 @@ Interests:
 
 <br/><br/>
 
-<img
-src="https://github-readme-stats.vercel.app/api?username=suryadev111&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&cache_seconds=21600"
-width="49%"
-alt="GitHub Statistics"
-/>
+<img src="./github-stats.svg"
+     width="100%"
+     alt="GitHub Statistics" />
 
-<img
-src="https://github-readme-streak-stats.herokuapp.com/?user=suryadev111&theme=radical&hide_border=true&date_format=M%20j%5B%2C%20Y%5D"
-width="49%"
-alt="GitHub Contribution Streak"
-/>
+<br/><br/>
+
+<img src="./top-languages.svg"
+     width="85%"
+     alt="Most Used Programming Languages" />
 
 </div>
 
@@ -164,11 +159,9 @@ alt="GitHub Contribution Streak"
 
 <br/><br/>
 
-<img
-src="https://github-profile-trophy.vercel.app/?username=suryadev111&theme=radical&no-frame=true&no-bg=true&column=4"
-width="100%"
-alt="GitHub Profile Trophies"
-/>
+<img src="./achievements.svg"
+     width="100%"
+     alt="GitHub Achievements" />
 
 </div>
 
@@ -182,11 +175,9 @@ alt="GitHub Profile Trophies"
 
 <br/><br/>
 
-<img
-src="https://raw.githubusercontent.com/suryadev111/suryadev111/main/activity-graph.svg"
-width="100%"
-alt="Contribution Activity Graph"
-/>
+<img src="./activity-graph.svg"
+     width="100%"
+     alt="Contribution Activity Graph" />
 
 </div>
 
@@ -200,11 +191,9 @@ alt="Contribution Activity Graph"
 
 <br/><br/>
 
-<img
-src="https://ghchart.rshah.org/00E5FF/suryadev111"
-width="100%"
-alt="GitHub Contribution Calendar"
-/>
+<img src="./contribution-calendar.svg"
+     width="100%"
+     alt="GitHub Contribution Calendar" />
 
 </div>
 
@@ -218,11 +207,9 @@ alt="GitHub Contribution Calendar"
 
 <br/><br/>
 
-<img
-src="https://raw.githubusercontent.com/suryadev111/suryadev111/output/github-contribution-grid-snake-dark.svg"
-width="100%"
-alt="Dark Contribution Snake Animation"
-/>
+<img src="https://raw.githubusercontent.com/suryadev111/suryadev111/output/github-contribution-grid-snake-dark.svg"
+     width="100%"
+     alt="Dark Contribution Snake Animation" />
 
 </div>
 
@@ -232,7 +219,7 @@ alt="Dark Contribution Snake Animation"
 
 # ◈ 08 — CODING ACTIVITY
 
-<sub>REAL-TIME DEVELOPMENT INSIGHTS • POWERED BY WAKATIME</sub>
+<sub>DEVELOPMENT INSIGHTS • POWERED BY WAKATIME</sub>
 
 <br/>
 
@@ -242,11 +229,9 @@ alt="Dark Contribution Snake Animation"
 
 <!--START_SECTION:waka-->
 
-<img
-src="https://raw.githubusercontent.com/suryadev111/suryadev111/main/assets/wakatime-dashboard.svg"
-width="100%"
-alt="WakaTime Coding Analytics Dashboard"
-/>
+<img src="./assets/wakatime-dashboard.svg"
+     width="100%"
+     alt="WakaTime Coding Analytics Dashboard" />
 
 <!--END_SECTION:waka-->
 
@@ -268,12 +253,9 @@ alt="WakaTime Coding Analytics Dashboard"
 
 <table>
 <tr>
-
 <td width="50%" align="center" valign="top">
 
 ### 🎮 Rock Paper Scissors
-
-<img src="https://placehold.co/500x180/0d1117/00f5ff?text=ROCK+PAPER+SCISSORS" width="100%" alt="Rock Paper Scissors"/>
 
 **INTERACTIVE GAME PROJECT**
 
@@ -291,8 +273,6 @@ A fun game built with interactive gameplay.
 
 ### ❌ Tic Tac Toe
 
-<img src="https://placehold.co/500x180/0d1117/00f5ff?text=TIC+TAC+TOE" width="100%" alt="Tic Tac Toe"/>
-
 **CLASSIC STRATEGY GAME**
 
 A simple and entertaining Tic Tac Toe project.
@@ -304,7 +284,6 @@ A simple and entertaining Tic Tac Toe project.
 </a>
 
 </td>
-
 </tr>
 </table>
 
@@ -328,7 +307,9 @@ A simple and entertaining Tic Tac Toe project.
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/suryadev111/suryadev111/main/3d-city.gif" width="100%" alt="Animated 3D Neon City" />
+<img src="./3d-city.gif"
+     width="100%"
+     alt="Animated 3D Neon City" />
 
 <br/>
 
