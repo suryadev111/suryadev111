@@ -63,7 +63,6 @@ Interests:
 - 🎮 Gamer when I'm not coding.
 
 </td>
-
 <td width="40%" align="center" valign="middle">
 
 <img src="https://skillicons.dev/icons?i=java,python,js,react,spring&perline=3&theme=dark" width="100%" />
@@ -137,19 +136,18 @@ Interests:
 
 <br/><br/>
 
-<img src="./github-stats.svg"
-     width="100%"
-     alt="GitHub Statistics" />
+<img height="180"
+src="./github-stats.svg"
+alt="GitHub Statistics" />
 
-<br/><br/>
-
-<img src="./top-languages.svg"
-     width="85%"
-     alt="Most Used Programming Languages" />
+<img height="180"
+src="https://streak-stats.demolab.com/?user=suryadev111&theme=radical&hide_border=true&timezone=Asia%2FKolkata"
+alt="GitHub Contribution Streak" />
 
 </div>
 
 ---
+
 
 <div align="center">
 
@@ -159,13 +157,16 @@ Interests:
 
 <br/><br/>
 
+
 <img src="./achievements.svg"
      width="100%"
-     alt="GitHub Achievements" />
+     alt="GitHub Profile Trophies" />
+
 
 </div>
 
 ---
+
 
 <div align="center">
 
@@ -191,7 +192,7 @@ Interests:
 
 <br/><br/>
 
-<img src="./contribution-calendar.svg"
+<img src="https://ghchart.rshah.org/00E5FF/suryadev111"
      width="100%"
      alt="GitHub Contribution Calendar" />
 
@@ -219,7 +220,7 @@ Interests:
 
 # ◈ 08 — CODING ACTIVITY
 
-<sub>DEVELOPMENT INSIGHTS • POWERED BY WAKATIME</sub>
+<sub>REAL-TIME DEVELOPMENT INSIGHTS • POWERED BY WAKATIME</sub>
 
 <br/>
 
@@ -229,9 +230,11 @@ Interests:
 
 <!--START_SECTION:waka-->
 
-<img src="./assets/wakatime-dashboard.svg"
-     width="100%"
-     alt="WakaTime Coding Analytics Dashboard" />
+<div align="center">
+  <img src="https://raw.githubusercontent.com/suryadev111/suryadev111/main/assets/wakatime-dashboard.svg"
+       width="100%"
+       alt="WakaTime Coding Analytics Dashboard"/>
+</div>
 
 <!--END_SECTION:waka-->
 
@@ -257,6 +260,8 @@ Interests:
 
 ### 🎮 Rock Paper Scissors
 
+<img src="https://placehold.co/500x180/0d1117/00f5ff?text=ROCK+PAPER+SCISSORS" width="100%" alt="Rock Paper Scissors"/>
+
 **INTERACTIVE GAME PROJECT**
 
 A fun game built with interactive gameplay.
@@ -268,10 +273,11 @@ A fun game built with interactive gameplay.
 </a>
 
 </td>
-
 <td width="50%" align="center" valign="top">
 
 ### ❌ Tic Tac Toe
+
+<img src="https://placehold.co/500x180/0d1117/00f5ff?text=TIC+TAC+TOE" width="100%" alt="Tic Tac Toe"/>
 
 **CLASSIC STRATEGY GAME**
 
@@ -307,9 +313,7 @@ A simple and entertaining Tic Tac Toe project.
 
 <br/><br/>
 
-<img src="./3d-city.gif"
-     width="100%"
-     alt="Animated 3D Neon City" />
+<img src="./3d-city.gif" width="100%" alt="Animated 3D Neon City" />
 
 <br/>
 
