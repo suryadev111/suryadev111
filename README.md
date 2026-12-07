@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,40:6C63FF,100:00E5FF&height=240&section=header&text=SURYA%20SHEKHAR%20BOSE&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=FULL%20STACK%20DEVELOPER%20%7C%20JAVA%20ENTHUSIAST%20%7C%20TECH%20EXPLORER&descSize=13&descAlignY=58&descColor=00E5FF" width="100%" />
@@ -136,13 +135,21 @@ Interests:
 
 <br/><br/>
 
-<img height="180"
-src="./github-stats.svg"
+<img height="170"
+src="https://github-readme-stats.vercel.app/api?username=suryadev111&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d0d1a&title_color=ff2d78&text_color=7df9ff&icon_color=ff2d78&ring_color=ff2d78"
 alt="GitHub Statistics" />
 
-<img height="180"
-src="https://streak-stats.demolab.com/?user=suryadev111&theme=radical&hide_border=true&timezone=Asia%2FKolkata"
+<br/><br/>
+
+<img height="170"
+src="https://streak-stats.demolab.com/?user=suryadev111&hide_border=true&timezone=Asia%2FKolkata&background=0d0d1a&ring=ff2d78&fire=ff2d78&currStreakNum=ffd84d&currStreakLabel=ffd84d&sideNums=ff2d78&sideLabels=ff2d78&dates=7df9ff"
 alt="GitHub Contribution Streak" />
+
+<br/><br/>
+
+<img height="170"
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=suryadev111&layout=compact&hide_border=true&langs_count=8&bg_color=0d0d1a&title_color=ff2d78&text_color=7df9ff"
+alt="Most Used Languages" />
 
 </div>
 
@@ -158,8 +165,7 @@ alt="GitHub Contribution Streak" />
 <br/><br/>
 
 
-<img src="./achievements.svg"
-     width="100%"
+<img src="https://github-profile-trophy.vercel.app/?username=suryadev111&theme=onedark&no-frame=true&no-bg=true&margin-w=15&margin-h=10&column=4&row=2"
      alt="GitHub Profile Trophies" />
 
 
