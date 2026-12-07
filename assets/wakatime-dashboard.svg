@@ -95,7 +95,7 @@
           font-family="Arial,sans-serif"
           font-size="23"
           font-weight="bold">
-      4h 58s
+      6h 27m 40s
     </text>
     
 
@@ -117,7 +117,7 @@
           font-family="Arial,sans-serif"
           font-size="23"
           font-weight="bold">
-      34m 25s
+      55m 23s
     </text>
     
 
@@ -139,7 +139,7 @@
           font-family="Arial,sans-serif"
           font-size="23"
           font-weight="bold">
-      Sun, 06 Dec
+      Mon, 07 Dec
     </text>
     
 
@@ -161,7 +161,7 @@
           font-family="Arial,sans-serif"
           font-size="23"
           font-weight="bold">
-      2 days
+      3 days
     </text>
     
 
@@ -307,9 +307,9 @@
           rx="8"
           fill="#20243A"/>
 
-    <rect x="367" y="331.7"
+    <rect x="367" y="353.4"
           width="42"
-          height="168.3"
+          height="146.6"
           rx="8"
           fill="url(#cyan)"/>
 
@@ -322,7 +322,7 @@
     </text>
 
     <text x="388"
-          y="321.7"
+          y="343.4"
           fill="#FFFFFF"
           text-anchor="middle"
           font-family="Arial,sans-serif"
@@ -337,9 +337,9 @@
           rx="8"
           fill="#20243A"/>
 
-    <rect x="445" y="310.0"
+    <rect x="445" y="334.5"
           width="42"
-          height="190.0"
+          height="165.5"
           rx="8"
           fill="url(#cyan)"/>
 
@@ -352,7 +352,7 @@
     </text>
 
     <text x="466"
-          y="300.0"
+          y="324.5"
           fill="#FFFFFF"
           text-anchor="middle"
           font-family="Arial,sans-serif"
@@ -367,9 +367,9 @@
           rx="8"
           fill="#20243A"/>
 
-    <rect x="523" y="497.0"
+    <rect x="523" y="310.0"
           width="42"
-          height="3.0"
+          height="190.0"
           rx="8"
           fill="url(#cyan)"/>
 
@@ -382,12 +382,12 @@
     </text>
 
     <text x="544"
-          y="487.0"
+          y="300.0"
           fill="#FFFFFF"
           text-anchor="middle"
           font-family="Arial,sans-serif"
           font-size="9">
-      0m
+      147m
     </text>
     
 
@@ -405,7 +405,7 @@
                 fill="none"
                 stroke="#00E5FF"
                 stroke-width="20"
-                stroke-dasharray="226.89 244.35"
+                stroke-dasharray="215.81 255.43"
                 stroke-dashoffset="0.00"
                 transform="rotate(-90 790 385)"/>
         
@@ -420,7 +420,7 @@
               fill="#DCE3F5"
               font-family="Arial,sans-serif"
               font-size="12">
-          Java
+          Other
         </text>
 
         <text x="970"
@@ -429,7 +429,7 @@
               text-anchor="end"
               font-family="Arial,sans-serif"
               font-size="11">
-          48.1%
+          45.8%
         </text>
         
 
@@ -438,8 +438,8 @@
                 fill="none"
                 stroke="#A78BFA"
                 stroke-width="20"
-                stroke-dasharray="72.55 398.69"
-                stroke-dashoffset="-226.89"
+                stroke-dasharray="141.03 330.21"
+                stroke-dashoffset="-215.81"
                 transform="rotate(-90 790 385)"/>
         
 
@@ -453,7 +453,7 @@
               fill="#DCE3F5"
               font-family="Arial,sans-serif"
               font-size="12">
-          Java Properties
+          Java
         </text>
 
         <text x="970"
@@ -462,7 +462,7 @@
               text-anchor="end"
               font-family="Arial,sans-serif"
               font-size="11">
-          15.4%
+          29.9%
         </text>
         
 
@@ -471,8 +471,8 @@
                 fill="none"
                 stroke="#F472B6"
                 stroke-width="20"
-                stroke-dasharray="60.30 410.94"
-                stroke-dashoffset="-299.44"
+                stroke-dasharray="45.10 426.14"
+                stroke-dashoffset="-356.84"
                 transform="rotate(-90 790 385)"/>
         
 
@@ -486,7 +486,7 @@
               fill="#DCE3F5"
               font-family="Arial,sans-serif"
               font-size="12">
-          Other
+          Java Properties
         </text>
 
         <text x="970"
@@ -495,7 +495,7 @@
               text-anchor="end"
               font-family="Arial,sans-serif"
               font-size="11">
-          12.8%
+          9.6%
         </text>
         
 
@@ -504,8 +504,8 @@
                 fill="none"
                 stroke="#34D399"
                 stroke-width="20"
-                stroke-dasharray="47.30 423.94"
-                stroke-dashoffset="-359.74"
+                stroke-dasharray="29.40 441.84"
+                stroke-dashoffset="-401.93"
                 transform="rotate(-90 790 385)"/>
         
 
@@ -528,7 +528,7 @@
               text-anchor="end"
               font-family="Arial,sans-serif"
               font-size="11">
-          10.0%
+          6.2%
         </text>
         
 
@@ -537,8 +537,8 @@
                 fill="none"
                 stroke="#FBBF24"
                 stroke-width="20"
-                stroke-dasharray="32.04 439.20"
-                stroke-dashoffset="-407.04"
+                stroke-dasharray="19.92 451.32"
+                stroke-dashoffset="-431.33"
                 transform="rotate(-90 790 385)"/>
         
 
@@ -561,7 +561,7 @@
               text-anchor="end"
               font-family="Arial,sans-serif"
               font-size="11">
-          6.8%
+          4.2%
         </text>
         
 
@@ -570,8 +570,8 @@
                 fill="none"
                 stroke="#60A5FA"
                 stroke-width="20"
-                stroke-dasharray="30.14 441.09"
-                stroke-dashoffset="-439.08"
+                stroke-dasharray="18.74 452.50"
+                stroke-dashoffset="-451.25"
                 transform="rotate(-90 790 385)"/>
         
 
@@ -594,7 +594,7 @@
               text-anchor="end"
               font-family="Arial,sans-serif"
               font-size="11">
-          6.4%
+          4.0%
         </text>
         
 
@@ -625,7 +625,7 @@
       font-family="Arial,sans-serif"
       font-size="11">
   01 Dec 2026 — 07 Dec 2026 |
-  TOP LANGUAGE: Java
+  TOP LANGUAGE: Other
 </text>
 
 <text x="960" y="590"
