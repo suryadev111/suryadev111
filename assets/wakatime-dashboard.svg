@@ -95,7 +95,7 @@
           font-family="Arial,sans-serif"
           font-size="23"
           font-weight="bold">
-      6h 27m 40s
+      8h 17m 30s
     </text>
     
 
@@ -117,7 +117,7 @@
           font-family="Arial,sans-serif"
           font-size="23"
           font-weight="bold">
-      55m 23s
+      1h 11m 4s
     </text>
     
 
@@ -161,7 +161,7 @@
           font-family="Arial,sans-serif"
           font-size="23"
           font-weight="bold">
-      3 days
+      4 days
     </text>
     
 
@@ -367,9 +367,9 @@
           rx="8"
           fill="#20243A"/>
 
-    <rect x="523" y="497.0"
+    <rect x="523" y="357.7"
           width="42"
-          height="3.0"
+          height="142.3"
           rx="8"
           fill="url(#cyan)"/>
 
@@ -382,12 +382,12 @@
     </text>
 
     <text x="544"
-          y="487.0"
+          y="347.7"
           fill="#FFFFFF"
           text-anchor="middle"
           font-family="Arial,sans-serif"
           font-size="9">
-      0m
+      110m
     </text>
     
 
@@ -405,7 +405,7 @@
                 fill="none"
                 stroke="#00E5FF"
                 stroke-width="20"
-                stroke-dasharray="215.81 255.43"
+                stroke-dasharray="168.16 303.08"
                 stroke-dashoffset="0.00"
                 transform="rotate(-90 790 385)"/>
         
@@ -429,7 +429,7 @@
               text-anchor="end"
               font-family="Arial,sans-serif"
               font-size="11">
-          45.8%
+          35.7%
         </text>
         
 
@@ -438,8 +438,8 @@
                 fill="none"
                 stroke="#A78BFA"
                 stroke-width="20"
-                stroke-dasharray="141.03 330.21"
-                stroke-dashoffset="-215.81"
+                stroke-dasharray="127.12 344.12"
+                stroke-dashoffset="-168.16"
                 transform="rotate(-90 790 385)"/>
         
 
@@ -462,7 +462,7 @@
               text-anchor="end"
               font-family="Arial,sans-serif"
               font-size="11">
-          29.9%
+          27.0%
         </text>
         
 
@@ -471,8 +471,8 @@
                 fill="none"
                 stroke="#F472B6"
                 stroke-width="20"
-                stroke-dasharray="45.10 426.14"
-                stroke-dashoffset="-356.84"
+                stroke-dasharray="69.37 401.87"
+                stroke-dashoffset="-295.28"
                 transform="rotate(-90 790 385)"/>
         
 
@@ -495,7 +495,7 @@
               text-anchor="end"
               font-family="Arial,sans-serif"
               font-size="11">
-          9.6%
+          14.7%
         </text>
         
 
@@ -504,8 +504,8 @@
                 fill="none"
                 stroke="#34D399"
                 stroke-width="20"
-                stroke-dasharray="29.40 441.84"
-                stroke-dashoffset="-401.93"
+                stroke-dasharray="52.58 418.66"
+                stroke-dashoffset="-364.66"
                 transform="rotate(-90 790 385)"/>
         
 
@@ -519,7 +519,7 @@
               fill="#DCE3F5"
               font-family="Arial,sans-serif"
               font-size="12">
-          SQL
+          Markdown
         </text>
 
         <text x="970"
@@ -528,7 +528,7 @@
               text-anchor="end"
               font-family="Arial,sans-serif"
               font-size="11">
-          6.2%
+          11.2%
         </text>
         
 
@@ -537,8 +537,8 @@
                 fill="none"
                 stroke="#FBBF24"
                 stroke-width="20"
-                stroke-dasharray="19.92 451.32"
-                stroke-dashoffset="-431.33"
+                stroke-dasharray="22.91 448.33"
+                stroke-dashoffset="-417.24"
                 transform="rotate(-90 790 385)"/>
         
 
@@ -552,7 +552,7 @@
               fill="#DCE3F5"
               font-family="Arial,sans-serif"
               font-size="12">
-          XML
+          SQL
         </text>
 
         <text x="970"
@@ -561,7 +561,7 @@
               text-anchor="end"
               font-family="Arial,sans-serif"
               font-size="11">
-          4.2%
+          4.9%
         </text>
         
 
@@ -570,8 +570,8 @@
                 fill="none"
                 stroke="#60A5FA"
                 stroke-width="20"
-                stroke-dasharray="18.74 452.50"
-                stroke-dashoffset="-451.25"
+                stroke-dasharray="15.52 455.72"
+                stroke-dashoffset="-440.14"
                 transform="rotate(-90 790 385)"/>
         
 
@@ -585,7 +585,7 @@
               fill="#DCE3F5"
               font-family="Arial,sans-serif"
               font-size="12">
-          Text
+          XML
         </text>
 
         <text x="970"
@@ -594,7 +594,7 @@
               text-anchor="end"
               font-family="Arial,sans-serif"
               font-size="11">
-          4.0%
+          3.3%
         </text>
         
 
