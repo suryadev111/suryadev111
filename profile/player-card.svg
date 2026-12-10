@@ -27,17 +27,17 @@
 <text class="rank" x="190" y="86">RANK: APPRENTICE DEV</text>
 <text class="handle" x="770" y="50" text-anchor="end">@suryadev111</text>
 <text class="lab" x="190" y="116">EXPERIENCE</text>
-<text class="xp" x="770" y="116" text-anchor="end">980 / 1,600 XP</text>
+<text class="xp" x="770" y="116" text-anchor="end">1,000 / 1,600 XP</text>
 <rect x="190" y="124" width="580" height="14" rx="7" fill="#1a1a33"/>
-<rect x="190" y="124" width="66.3" height="14" rx="7" fill="url(#g1)"/>
+<rect x="190" y="124" width="82.9" height="14" rx="7" fill="url(#g1)"/>
 <rect class="chip" x="190" y="150" width="108" height="46" rx="8"/><text class="chipv" x="244" y="173" text-anchor="middle">76</text><text class="chipl" x="244" y="187" text-anchor="middle">COMMITS</text>
 <rect class="chip" x="308" y="150" width="108" height="46" rx="8"/><text class="chipv" x="362" y="173" text-anchor="middle">0</text><text class="chipl" x="362" y="187" text-anchor="middle">PULL REQUESTS</text>
 <rect class="chip" x="426" y="150" width="108" height="46" rx="8"/><text class="chipv" x="480" y="173" text-anchor="middle">5</text><text class="chipl" x="480" y="187" text-anchor="middle">REPOSITORIES</text>
-<rect class="chip" x="544" y="150" width="108" height="46" rx="8"/><text class="chipv" x="598" y="173" text-anchor="middle">3</text><text class="chipl" x="598" y="187" text-anchor="middle">STARS</text>
+<rect class="chip" x="544" y="150" width="108" height="46" rx="8"/><text class="chipv" x="598" y="173" text-anchor="middle">4</text><text class="chipl" x="598" y="187" text-anchor="middle">STARS</text>
 <rect class="chip" x="662" y="150" width="108" height="46" rx="8"/><text class="chipv" x="716" y="173" text-anchor="middle">1</text><text class="chipl" x="716" y="187" text-anchor="middle">FOLLOWERS</text>
 <text class="lab" x="190" y="216">SKILL TREE</text>
 <clipPath id="lb"><rect x="190" y="224" width="580" height="10" rx="5"/></clipPath>
 <g clip-path="url(#lb)"><rect x="190.0" y="224" width="580.0" height="10" fill="#e8963a"/></g>
 <circle cx="194" cy="252" r="4" fill="#e8963a"/><text class="leg" x="203" y="256">Java 100%</text>
-<text class="small" x="770" y="72" text-anchor="end">UPDATED 2026-12-09</text>
+<text class="small" x="770" y="72" text-anchor="end">UPDATED 2026-12-10</text>
 </svg>
