@@ -187,9 +187,9 @@
           rx="8"
           fill="#20243A"/>
 
-    <rect x="55" y="497.0"
+    <rect x="55" y="353.4"
           width="42"
-          height="3.0"
+          height="146.6"
           rx="8"
           fill="url(#cyan)"/>
 
@@ -198,40 +198,10 @@
           text-anchor="middle"
           font-family="Arial,sans-serif"
           font-size="11">
-      Fri
-    </text>
-
-    <text x="76"
-          y="487.0"
-          fill="#FFFFFF"
-          text-anchor="middle"
-          font-family="Arial,sans-serif"
-          font-size="9">
-      0m
-    </text>
-    
-
-    <rect x="133" y="310"
-          width="42"
-          height="190"
-          rx="8"
-          fill="#20243A"/>
-
-    <rect x="133" y="353.4"
-          width="42"
-          height="146.6"
-          rx="8"
-          fill="url(#cyan)"/>
-
-    <text x="154" y="525"
-          fill="#A5ADC3"
-          text-anchor="middle"
-          font-family="Arial,sans-serif"
-          font-size="11">
       Sat
     </text>
 
-    <text x="154"
+    <text x="76"
           y="343.4"
           fill="#FFFFFF"
           text-anchor="middle"
@@ -241,19 +211,19 @@
     </text>
     
 
-    <rect x="211" y="310"
+    <rect x="133" y="310"
           width="42"
           height="190"
           rx="8"
           fill="#20243A"/>
 
-    <rect x="211" y="334.5"
+    <rect x="133" y="334.5"
           width="42"
           height="165.5"
           rx="8"
           fill="url(#cyan)"/>
 
-    <text x="232" y="525"
+    <text x="154" y="525"
           fill="#A5ADC3"
           text-anchor="middle"
           font-family="Arial,sans-serif"
@@ -261,7 +231,7 @@
       Sun
     </text>
 
-    <text x="232"
+    <text x="154"
           y="324.5"
           fill="#FFFFFF"
           text-anchor="middle"
@@ -271,19 +241,19 @@
     </text>
     
 
-    <rect x="289" y="310"
+    <rect x="211" y="310"
           width="42"
           height="190"
           rx="8"
           fill="#20243A"/>
 
-    <rect x="289" y="310.0"
+    <rect x="211" y="310.0"
           width="42"
           height="190.0"
           rx="8"
           fill="url(#cyan)"/>
 
-    <text x="310" y="525"
+    <text x="232" y="525"
           fill="#A5ADC3"
           text-anchor="middle"
           font-family="Arial,sans-serif"
@@ -291,7 +261,7 @@
       Mon
     </text>
 
-    <text x="310"
+    <text x="232"
           y="300.0"
           fill="#FFFFFF"
           text-anchor="middle"
@@ -301,19 +271,19 @@
     </text>
     
 
-    <rect x="367" y="310"
+    <rect x="289" y="310"
           width="42"
           height="190"
           rx="8"
           fill="#20243A"/>
 
-    <rect x="367" y="356.5"
+    <rect x="289" y="356.5"
           width="42"
           height="143.5"
           rx="8"
           fill="url(#cyan)"/>
 
-    <text x="388" y="525"
+    <text x="310" y="525"
           fill="#A5ADC3"
           text-anchor="middle"
           font-family="Arial,sans-serif"
@@ -321,7 +291,7 @@
       Tue
     </text>
 
-    <text x="388"
+    <text x="310"
           y="346.5"
           fill="#FFFFFF"
           text-anchor="middle"
@@ -331,19 +301,19 @@
     </text>
     
 
-    <rect x="445" y="310"
+    <rect x="367" y="310"
           width="42"
           height="190"
           rx="8"
           fill="#20243A"/>
 
-    <rect x="445" y="497.0"
+    <rect x="367" y="497.0"
           width="42"
           height="3.0"
           rx="8"
           fill="url(#cyan)"/>
 
-    <text x="466" y="525"
+    <text x="388" y="525"
           fill="#A5ADC3"
           text-anchor="middle"
           font-family="Arial,sans-serif"
@@ -351,7 +321,7 @@
       Wed
     </text>
 
-    <text x="466"
+    <text x="388"
           y="487.0"
           fill="#FFFFFF"
           text-anchor="middle"
@@ -361,15 +331,45 @@
     </text>
     
 
+    <rect x="445" y="310"
+          width="42"
+          height="190"
+          rx="8"
+          fill="#20243A"/>
+
+    <rect x="445" y="388.2"
+          width="42"
+          height="111.8"
+          rx="8"
+          fill="url(#cyan)"/>
+
+    <text x="466" y="525"
+          fill="#A5ADC3"
+          text-anchor="middle"
+          font-family="Arial,sans-serif"
+          font-size="11">
+      Thu
+    </text>
+
+    <text x="466"
+          y="378.2"
+          fill="#FFFFFF"
+          text-anchor="middle"
+          font-family="Arial,sans-serif"
+          font-size="9">
+      86m
+    </text>
+    
+
     <rect x="523" y="310"
           width="42"
           height="190"
           rx="8"
           fill="#20243A"/>
 
-    <rect x="523" y="388.2"
+    <rect x="523" y="497.0"
           width="42"
-          height="111.8"
+          height="3.0"
           rx="8"
           fill="url(#cyan)"/>
 
@@ -378,16 +378,16 @@
           text-anchor="middle"
           font-family="Arial,sans-serif"
           font-size="11">
-      Thu
+      Fri
     </text>
 
     <text x="544"
-          y="378.2"
+          y="487.0"
           fill="#FFFFFF"
           text-anchor="middle"
           font-family="Arial,sans-serif"
           font-size="9">
-      86m
+      0m
     </text>
     
 
@@ -624,7 +624,7 @@
       fill="#8B91A8"
       font-family="Arial,sans-serif"
       font-size="11">
-  04 Dec 2026 — 10 Dec 2026 |
+  05 Dec 2026 — 11 Dec 2026 |
   TOP LANGUAGE: Other
 </text>
 
