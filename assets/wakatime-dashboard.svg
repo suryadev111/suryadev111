@@ -95,7 +95,7 @@
           font-family="Arial,sans-serif"
           font-size="23"
           font-weight="bold">
-      3h 50m 47s
+      1h 59m 58s
     </text>
     
 
@@ -117,7 +117,7 @@
           font-family="Arial,sans-serif"
           font-size="23"
           font-weight="bold">
-      32m 58s
+      17m 8s
     </text>
     
 
@@ -139,7 +139,7 @@
           font-family="Arial,sans-serif"
           font-size="23"
           font-weight="bold">
-      Tue, 08 Dec
+      Thu, 10 Dec
     </text>
     
 
@@ -187,9 +187,9 @@
           rx="8"
           fill="#20243A"/>
 
-    <rect x="55" y="310.0"
+    <rect x="55" y="497.0"
           width="42"
-          height="190.0"
+          height="3.0"
           rx="8"
           fill="url(#cyan)"/>
 
@@ -198,40 +198,10 @@
           text-anchor="middle"
           font-family="Arial,sans-serif"
           font-size="11">
-      Tue
-    </text>
-
-    <text x="76"
-          y="300.0"
-          fill="#FFFFFF"
-          text-anchor="middle"
-          font-family="Arial,sans-serif"
-          font-size="9">
-      111m
-    </text>
-    
-
-    <rect x="133" y="310"
-          width="42"
-          height="190"
-          rx="8"
-          fill="#20243A"/>
-
-    <rect x="133" y="497.0"
-          width="42"
-          height="3.0"
-          rx="8"
-          fill="url(#cyan)"/>
-
-    <text x="154" y="525"
-          fill="#A5ADC3"
-          text-anchor="middle"
-          font-family="Arial,sans-serif"
-          font-size="11">
       Wed
     </text>
 
-    <text x="154"
+    <text x="76"
           y="487.0"
           fill="#FFFFFF"
           text-anchor="middle"
@@ -241,19 +211,19 @@
     </text>
     
 
-    <rect x="211" y="310"
+    <rect x="133" y="310"
           width="42"
           height="190"
           rx="8"
           fill="#20243A"/>
 
-    <rect x="211" y="352.0"
+    <rect x="133" y="310.0"
           width="42"
-          height="148.0"
+          height="190.0"
           rx="8"
           fill="url(#cyan)"/>
 
-    <text x="232" y="525"
+    <text x="154" y="525"
           fill="#A5ADC3"
           text-anchor="middle"
           font-family="Arial,sans-serif"
@@ -261,8 +231,8 @@
       Thu
     </text>
 
-    <text x="232"
-          y="342.0"
+    <text x="154"
+          y="300.0"
           fill="#FFFFFF"
           text-anchor="middle"
           font-family="Arial,sans-serif"
@@ -271,19 +241,19 @@
     </text>
     
 
-    <rect x="289" y="310"
+    <rect x="211" y="310"
           width="42"
           height="190"
           rx="8"
           fill="#20243A"/>
 
-    <rect x="289" y="497.0"
+    <rect x="211" y="497.0"
           width="42"
           height="3.0"
           rx="8"
           fill="url(#cyan)"/>
 
-    <text x="310" y="525"
+    <text x="232" y="525"
           fill="#A5ADC3"
           text-anchor="middle"
           font-family="Arial,sans-serif"
@@ -291,7 +261,7 @@
       Fri
     </text>
 
-    <text x="310"
+    <text x="232"
           y="487.0"
           fill="#FFFFFF"
           text-anchor="middle"
@@ -301,15 +271,45 @@
     </text>
     
 
+    <rect x="289" y="310"
+          width="42"
+          height="190"
+          rx="8"
+          fill="#20243A"/>
+
+    <rect x="289" y="428.9"
+          width="42"
+          height="71.1"
+          rx="8"
+          fill="url(#cyan)"/>
+
+    <text x="310" y="525"
+          fill="#A5ADC3"
+          text-anchor="middle"
+          font-family="Arial,sans-serif"
+          font-size="11">
+      Sat
+    </text>
+
+    <text x="310"
+          y="418.9"
+          fill="#FFFFFF"
+          text-anchor="middle"
+          font-family="Arial,sans-serif"
+          font-size="9">
+      32m
+    </text>
+    
+
     <rect x="367" y="310"
           width="42"
           height="190"
           rx="8"
           fill="#20243A"/>
 
-    <rect x="367" y="444.6"
+    <rect x="367" y="497.0"
           width="42"
-          height="55.4"
+          height="3.0"
           rx="8"
           fill="url(#cyan)"/>
 
@@ -318,16 +318,16 @@
           text-anchor="middle"
           font-family="Arial,sans-serif"
           font-size="11">
-      Sat
+      Sun
     </text>
 
     <text x="388"
-          y="434.6"
+          y="487.0"
           fill="#FFFFFF"
           text-anchor="middle"
           font-family="Arial,sans-serif"
           font-size="9">
-      32m
+      0m
     </text>
     
 
@@ -348,7 +348,7 @@
           text-anchor="middle"
           font-family="Arial,sans-serif"
           font-size="11">
-      Sun
+      Mon
     </text>
 
     <text x="466"
@@ -378,7 +378,7 @@
           text-anchor="middle"
           font-family="Arial,sans-serif"
           font-size="11">
-      Mon
+      Tue
     </text>
 
     <text x="544"
@@ -405,7 +405,7 @@
                 fill="none"
                 stroke="#00E5FF"
                 stroke-width="20"
-                stroke-dasharray="250.59 220.65"
+                stroke-dasharray="264.01 207.23"
                 stroke-dashoffset="0.00"
                 transform="rotate(-90 790 385)"/>
         
@@ -429,7 +429,7 @@
               text-anchor="end"
               font-family="Arial,sans-serif"
               font-size="11">
-          53.2%
+          56.0%
         </text>
         
 
@@ -438,8 +438,8 @@
                 fill="none"
                 stroke="#A78BFA"
                 stroke-width="20"
-                stroke-dasharray="75.78 395.45"
-                stroke-dashoffset="-250.59"
+                stroke-dasharray="84.84 386.40"
+                stroke-dashoffset="-264.01"
                 transform="rotate(-90 790 385)"/>
         
 
@@ -453,7 +453,7 @@
               fill="#DCE3F5"
               font-family="Arial,sans-serif"
               font-size="12">
-          Java Properties
+          JSON with Comments
         </text>
 
         <text x="970"
@@ -462,7 +462,7 @@
               text-anchor="end"
               font-family="Arial,sans-serif"
               font-size="11">
-          16.1%
+          18.0%
         </text>
         
 
@@ -471,8 +471,8 @@
                 fill="none"
                 stroke="#F472B6"
                 stroke-width="20"
-                stroke-dasharray="44.10 427.14"
-                stroke-dashoffset="-326.37"
+                stroke-dasharray="61.50 409.74"
+                stroke-dashoffset="-348.85"
                 transform="rotate(-90 790 385)"/>
         
 
@@ -486,7 +486,7 @@
               fill="#DCE3F5"
               font-family="Arial,sans-serif"
               font-size="12">
-          JSON with Comments
+          Git
         </text>
 
         <text x="970"
@@ -495,7 +495,7 @@
               text-anchor="end"
               font-family="Arial,sans-serif"
               font-size="11">
-          9.4%
+          13.1%
         </text>
         
 
@@ -504,8 +504,8 @@
                 fill="none"
                 stroke="#34D399"
                 stroke-width="20"
-                stroke-dasharray="37.15 434.09"
-                stroke-dashoffset="-370.47"
+                stroke-dasharray="60.89 410.35"
+                stroke-dashoffset="-410.35"
                 transform="rotate(-90 790 385)"/>
         
 
@@ -519,7 +519,7 @@
               fill="#DCE3F5"
               font-family="Arial,sans-serif"
               font-size="12">
-          Java
+          Other
         </text>
 
         <text x="970"
@@ -528,73 +528,7 @@
               text-anchor="end"
               font-family="Arial,sans-serif"
               font-size="11">
-          7.9%
-        </text>
-        
-
-        <circle cx="790" cy="385"
-                r="75"
-                fill="none"
-                stroke="#FBBF24"
-                stroke-width="20"
-                stroke-dasharray="31.97 439.27"
-                stroke-dashoffset="-407.62"
-                transform="rotate(-90 790 385)"/>
-        
-
-        <circle cx="900"
-                cy="464"
-                r="5"
-                fill="#FBBF24"/>
-
-        <text x="913"
-              y="468"
-              fill="#DCE3F5"
-              font-family="Arial,sans-serif"
-              font-size="12">
-          Git
-        </text>
-
-        <text x="970"
-              y="468"
-              fill="#8F9AB5"
-              text-anchor="end"
-              font-family="Arial,sans-serif"
-              font-size="11">
-          6.8%
-        </text>
-        
-
-        <circle cx="790" cy="385"
-                r="75"
-                fill="none"
-                stroke="#60A5FA"
-                stroke-width="20"
-                stroke-dasharray="31.65 439.59"
-                stroke-dashoffset="-439.59"
-                transform="rotate(-90 790 385)"/>
-        
-
-        <circle cx="900"
-                cy="501"
-                r="5"
-                fill="#60A5FA"/>
-
-        <text x="913"
-              y="505"
-              fill="#DCE3F5"
-              font-family="Arial,sans-serif"
-              font-size="12">
-          Other
-        </text>
-
-        <text x="970"
-              y="505"
-              fill="#8F9AB5"
-              text-anchor="end"
-              font-family="Arial,sans-serif"
-              font-size="11">
-          6.7%
+          12.9%
         </text>
         
 
@@ -604,7 +538,7 @@
           font-family="Arial,sans-serif"
           font-size="19"
           font-weight="bold">
-      6
+      4
     </text>
 
     <text x="790" y="402"
@@ -624,7 +558,7 @@
       fill="#8B91A8"
       font-family="Arial,sans-serif"
       font-size="11">
-  08 Dec 2026 — 14 Dec 2026 |
+  09 Dec 2026 — 15 Dec 2026 |
   TOP LANGUAGE: Markdown
 </text>
 
