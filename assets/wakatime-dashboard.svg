@@ -95,7 +95,7 @@
           font-family="Arial,sans-serif"
           font-size="23"
           font-weight="bold">
-      6h 17m 29s
+      3h 50m 47s
     </text>
     
 
@@ -117,7 +117,7 @@
           font-family="Arial,sans-serif"
           font-size="23"
           font-weight="bold">
-      53m 56s
+      32m 58s
     </text>
     
 
@@ -139,7 +139,7 @@
           font-family="Arial,sans-serif"
           font-size="23"
           font-weight="bold">
-      Mon, 07 Dec
+      Tue, 08 Dec
     </text>
     
 
@@ -161,7 +161,7 @@
           font-family="Arial,sans-serif"
           font-size="23"
           font-weight="bold">
-      1 days
+      0 days
     </text>
     
 
@@ -198,7 +198,7 @@
           text-anchor="middle"
           font-family="Arial,sans-serif"
           font-size="11">
-      Mon
+      Tue
     </text>
 
     <text x="76"
@@ -207,7 +207,7 @@
           text-anchor="middle"
           font-family="Arial,sans-serif"
           font-size="9">
-      147m
+      111m
     </text>
     
 
@@ -217,9 +217,9 @@
           rx="8"
           fill="#20243A"/>
 
-    <rect x="133" y="356.5"
+    <rect x="133" y="497.0"
           width="42"
-          height="143.5"
+          height="3.0"
           rx="8"
           fill="url(#cyan)"/>
 
@@ -228,40 +228,10 @@
           text-anchor="middle"
           font-family="Arial,sans-serif"
           font-size="11">
-      Tue
-    </text>
-
-    <text x="154"
-          y="346.5"
-          fill="#FFFFFF"
-          text-anchor="middle"
-          font-family="Arial,sans-serif"
-          font-size="9">
-      111m
-    </text>
-    
-
-    <rect x="211" y="310"
-          width="42"
-          height="190"
-          rx="8"
-          fill="#20243A"/>
-
-    <rect x="211" y="497.0"
-          width="42"
-          height="3.0"
-          rx="8"
-          fill="url(#cyan)"/>
-
-    <text x="232" y="525"
-          fill="#A5ADC3"
-          text-anchor="middle"
-          font-family="Arial,sans-serif"
-          font-size="11">
       Wed
     </text>
 
-    <text x="232"
+    <text x="154"
           y="487.0"
           fill="#FFFFFF"
           text-anchor="middle"
@@ -271,19 +241,19 @@
     </text>
     
 
-    <rect x="289" y="310"
+    <rect x="211" y="310"
           width="42"
           height="190"
           rx="8"
           fill="#20243A"/>
 
-    <rect x="289" y="388.2"
+    <rect x="211" y="352.0"
           width="42"
-          height="111.8"
+          height="148.0"
           rx="8"
           fill="url(#cyan)"/>
 
-    <text x="310" y="525"
+    <text x="232" y="525"
           fill="#A5ADC3"
           text-anchor="middle"
           font-family="Arial,sans-serif"
@@ -291,8 +261,8 @@
       Thu
     </text>
 
-    <text x="310"
-          y="378.2"
+    <text x="232"
+          y="342.0"
           fill="#FFFFFF"
           text-anchor="middle"
           font-family="Arial,sans-serif"
@@ -301,19 +271,19 @@
     </text>
     
 
-    <rect x="367" y="310"
+    <rect x="289" y="310"
           width="42"
           height="190"
           rx="8"
           fill="#20243A"/>
 
-    <rect x="367" y="497.0"
+    <rect x="289" y="497.0"
           width="42"
           height="3.0"
           rx="8"
           fill="url(#cyan)"/>
 
-    <text x="388" y="525"
+    <text x="310" y="525"
           fill="#A5ADC3"
           text-anchor="middle"
           font-family="Arial,sans-serif"
@@ -321,7 +291,7 @@
       Fri
     </text>
 
-    <text x="388"
+    <text x="310"
           y="487.0"
           fill="#FFFFFF"
           text-anchor="middle"
@@ -331,15 +301,45 @@
     </text>
     
 
+    <rect x="367" y="310"
+          width="42"
+          height="190"
+          rx="8"
+          fill="#20243A"/>
+
+    <rect x="367" y="444.6"
+          width="42"
+          height="55.4"
+          rx="8"
+          fill="url(#cyan)"/>
+
+    <text x="388" y="525"
+          fill="#A5ADC3"
+          text-anchor="middle"
+          font-family="Arial,sans-serif"
+          font-size="11">
+      Sat
+    </text>
+
+    <text x="388"
+          y="434.6"
+          fill="#FFFFFF"
+          text-anchor="middle"
+          font-family="Arial,sans-serif"
+          font-size="9">
+      32m
+    </text>
+    
+
     <rect x="445" y="310"
           width="42"
           height="190"
           rx="8"
           fill="#20243A"/>
 
-    <rect x="445" y="458.2"
+    <rect x="445" y="497.0"
           width="42"
-          height="41.8"
+          height="3.0"
           rx="8"
           fill="url(#cyan)"/>
 
@@ -348,16 +348,16 @@
           text-anchor="middle"
           font-family="Arial,sans-serif"
           font-size="11">
-      Sat
+      Sun
     </text>
 
     <text x="466"
-          y="448.2"
+          y="487.0"
           fill="#FFFFFF"
           text-anchor="middle"
           font-family="Arial,sans-serif"
           font-size="9">
-      32m
+      0m
     </text>
     
 
@@ -378,7 +378,7 @@
           text-anchor="middle"
           font-family="Arial,sans-serif"
           font-size="11">
-      Sun
+      Mon
     </text>
 
     <text x="544"
@@ -405,7 +405,7 @@
                 fill="none"
                 stroke="#00E5FF"
                 stroke-width="20"
-                stroke-dasharray="202.49 268.75"
+                stroke-dasharray="250.59 220.65"
                 stroke-dashoffset="0.00"
                 transform="rotate(-90 790 385)"/>
         
@@ -420,7 +420,7 @@
               fill="#DCE3F5"
               font-family="Arial,sans-serif"
               font-size="12">
-          Other
+          Markdown
         </text>
 
         <text x="970"
@@ -429,7 +429,7 @@
               text-anchor="end"
               font-family="Arial,sans-serif"
               font-size="11">
-          43.0%
+          53.2%
         </text>
         
 
@@ -438,8 +438,8 @@
                 fill="none"
                 stroke="#A78BFA"
                 stroke-width="20"
-                stroke-dasharray="153.20 318.04"
-                stroke-dashoffset="-202.49"
+                stroke-dasharray="75.78 395.45"
+                stroke-dashoffset="-250.59"
                 transform="rotate(-90 790 385)"/>
         
 
@@ -453,7 +453,7 @@
               fill="#DCE3F5"
               font-family="Arial,sans-serif"
               font-size="12">
-          Markdown
+          Java Properties
         </text>
 
         <text x="970"
@@ -462,7 +462,7 @@
               text-anchor="end"
               font-family="Arial,sans-serif"
               font-size="11">
-          32.5%
+          16.1%
         </text>
         
 
@@ -471,8 +471,8 @@
                 fill="none"
                 stroke="#F472B6"
                 stroke-width="20"
-                stroke-dasharray="46.33 424.91"
-                stroke-dashoffset="-355.69"
+                stroke-dasharray="44.10 427.14"
+                stroke-dashoffset="-326.37"
                 transform="rotate(-90 790 385)"/>
         
 
@@ -486,7 +486,7 @@
               fill="#DCE3F5"
               font-family="Arial,sans-serif"
               font-size="12">
-          Java Properties
+          JSON with Comments
         </text>
 
         <text x="970"
@@ -495,7 +495,7 @@
               text-anchor="end"
               font-family="Arial,sans-serif"
               font-size="11">
-          9.8%
+          9.4%
         </text>
         
 
@@ -504,8 +504,8 @@
                 fill="none"
                 stroke="#34D399"
                 stroke-width="20"
-                stroke-dasharray="26.96 444.28"
-                stroke-dashoffset="-402.02"
+                stroke-dasharray="37.15 434.09"
+                stroke-dashoffset="-370.47"
                 transform="rotate(-90 790 385)"/>
         
 
@@ -519,7 +519,7 @@
               fill="#DCE3F5"
               font-family="Arial,sans-serif"
               font-size="12">
-          JSON with Comments
+          Java
         </text>
 
         <text x="970"
@@ -528,7 +528,7 @@
               text-anchor="end"
               font-family="Arial,sans-serif"
               font-size="11">
-          5.7%
+          7.9%
         </text>
         
 
@@ -537,8 +537,8 @@
                 fill="none"
                 stroke="#FBBF24"
                 stroke-width="20"
-                stroke-dasharray="22.71 448.53"
-                stroke-dashoffset="-428.98"
+                stroke-dasharray="31.97 439.27"
+                stroke-dashoffset="-407.62"
                 transform="rotate(-90 790 385)"/>
         
 
@@ -552,7 +552,7 @@
               fill="#DCE3F5"
               font-family="Arial,sans-serif"
               font-size="12">
-          Java
+          Git
         </text>
 
         <text x="970"
@@ -561,7 +561,7 @@
               text-anchor="end"
               font-family="Arial,sans-serif"
               font-size="11">
-          4.8%
+          6.8%
         </text>
         
 
@@ -570,8 +570,8 @@
                 fill="none"
                 stroke="#60A5FA"
                 stroke-width="20"
-                stroke-dasharray="19.54 451.69"
-                stroke-dashoffset="-451.69"
+                stroke-dasharray="31.65 439.59"
+                stroke-dashoffset="-439.59"
                 transform="rotate(-90 790 385)"/>
         
 
@@ -585,7 +585,7 @@
               fill="#DCE3F5"
               font-family="Arial,sans-serif"
               font-size="12">
-          Git
+          Other
         </text>
 
         <text x="970"
@@ -594,7 +594,7 @@
               text-anchor="end"
               font-family="Arial,sans-serif"
               font-size="11">
-          4.1%
+          6.7%
         </text>
         
 
@@ -624,8 +624,8 @@
       fill="#8B91A8"
       font-family="Arial,sans-serif"
       font-size="11">
-  07 Dec 2026 — 13 Dec 2026 |
-  TOP LANGUAGE: Other
+  08 Dec 2026 — 14 Dec 2026 |
+  TOP LANGUAGE: Markdown
 </text>
 
 <text x="960" y="590"
